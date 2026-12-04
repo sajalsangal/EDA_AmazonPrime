@@ -187,4 +187,4 @@ These insights can support **strategic decisions in content acquisition, persona
 
 ---
 
-Last auto-commit: Thu Dec  3 23:42:02 UTC 2026
+Last auto-commit: Fri Dec  4 12:54:31 UTC 2026
